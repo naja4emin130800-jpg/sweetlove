@@ -53,7 +53,9 @@ section{
     font-size:20px;
 }
 
-/* PAGE 1 */
+/* =========================
+   PAGE 1
+========================= */
 
 .page1{
     background:#f7f3f0;
@@ -100,15 +102,20 @@ section{
 }
 
 @keyframes float{
+
     0%,100%{
         transform:translateY(0px);
     }
+
     50%{
         transform:translateY(-15px);
     }
+
 }
 
-/* PAGE 2 */
+/* =========================
+   PAGE 2
+========================= */
 
 .page2{
     background:#252525;
@@ -211,10 +218,13 @@ section{
     opacity:1;
 }
 
-/* PAGE 3 */
+/* =========================
+   PAGE 3
+========================= */
 
 .page3{
     background:#1e1e1e;
+    position:relative;
 }
 
 .words{
@@ -238,18 +248,24 @@ section{
 }
 
 @keyframes pulse{
+
     0%{
         transform:scale(1);
     }
+
     50%{
         transform:scale(1.05);
     }
+
     100%{
         transform:scale(1);
     }
+
 }
 
-/* PAGE 4 */
+/* =========================
+   PAGE 4
+========================= */
 
 .page4{
     background:#232323;
@@ -274,12 +290,21 @@ section{
     line-height:48px;
 }
 
-/* PAGE 5 */
+/* =========================
+   PAGE 5
+========================= */
 
 .page5{
     background:#8b4559;
     display:flex;
     justify-content:space-around;
+    align-items:center;
+}
+
+.left-photo{
+    width:45%;
+    display:flex;
+    justify-content:center;
     align-items:center;
 }
 
@@ -333,6 +358,7 @@ section{
     font-size:20px;
     cursor:pointer;
 }
+
 /* =========================
    RESPONSIVE MOBILE & WINDOWS
 ========================= */
@@ -486,6 +512,10 @@ html,body{
         flex-direction:column;
         gap:40px;
         text-align:center;
+    }
+
+    .left-photo{
+        width:100%;
     }
 
     .left-photo img{
@@ -797,236 +827,9 @@ html,body{
 
 }
 
-/* SOFT GLOW */
-
-.glow-text{
-    animation:softGlow 4s ease-in-out infinite alternate;
-}
-
-/* SLOW WAVE */
-
-.wave-text{
-    display:inline-block;
-    animation:slowWave 4s ease-in-out infinite;
-}
-
-/* FLOAT */
-
-@keyframes smoothFloat{
-
-    0%{
-        transform:translateY(0px) rotate(0deg);
-    }
-
-    25%{
-        transform:translateY(-6px) rotate(1deg);
-    }
-
-    50%{
-        transform:translateY(-12px) rotate(0deg);
-    }
-
-    75%{
-        transform:translateY(-6px) rotate(-1deg);
-    }
-
-    100%{
-        transform:translateY(0px) rotate(0deg);
-    }
-
-}
-
-/* GLOW */
-
-@keyframes softGlow{
-
-    0%{
-        text-shadow:
-        0 0 5px rgba(255,255,255,.3);
-    }
-
-    100%{
-        text-shadow:
-        0 0 12px rgba(255,255,255,.7),
-        0 0 24px rgba(255,182,193,.5),
-        0 0 38px rgba(255,105,180,.4);
-    }
-
-}
-
-/* WAVE */
-
-@keyframes slowWave{
-
-    0%{
-        transform:rotate(0deg);
-    }
-
-    20%{
-        transform:rotate(1deg);
-    }
-
-    40%{
-        transform:rotate(-1deg);
-    }
-
-    60%{
-        transform:rotate(1deg);
-    }
-
-    80%{
-        transform:rotate(-1deg);
-    }
-
-    100%{
-        transform:rotate(0deg);
-    }
-    .title-love{
-    font-size:70px;
-    letter-spacing:3px;
-    text-align:center;
-    filter:drop-shadow(0 0 20px rgba(255,182,193,.5));
-}
-.crazy-text{
-    font-size:70px;
-    text-align:center;
-    letter-spacing:4px;
-    line-height:90px;
-    font-weight:bold;
-}
-
-.crazy-text span{
-    display:inline-block;
-    animation:floaty 3s ease-in-out infinite;
-}
-
-/* SETIAP HURUF BEDA GERAK */
-
-.crazy-text span:nth-child(1){animation-delay:.5s;}
-.crazy-text span:nth-child(2){animation-delay:.3s;}
-.crazy-text span:nth-child(3){animation-delay:.5s;}
-.crazy-text span:nth-child(4){animation-delay:.7s;}
-.crazy-text span:nth-child(5){animation-delay:.9s;}
-.crazy-text span:nth-child(6){animation-delay:1.1s;}
-.crazy-text span:nth-child(7){animation-delay:1.3s;}
-.crazy-text span:nth-child(8){animation-delay:1.5s;}
-.crazy-text span:nth-child(9){animation-delay:1.7s;}
-.crazy-text span:nth-child(10){animation-delay:1.9s;}
-.crazy-text span:nth-child(11){animation-delay:2.1s;}
-.crazy-text span:nth-child(12){animation-delay:2.3s;}
-.crazy-text span:nth-child(13){animation-delay:2.5s;}
-.crazy-text span:nth-child(14){animation-delay:2.7s;}
-.crazy-text span:nth-child(15){animation-delay:2.9s;}
-.crazy-text span:nth-child(16){animation-delay:3.1s;}
-.crazy-text span:nth-child(17){animation-delay:3.3s;}
-.crazy-text span:nth-child(18){animation-delay:3.5s;}
-.crazy-text span:nth-child(19){animation-delay:3.7s;}
-
-/* GERAK RANDOM HALUS */
-
-@keyframes floaty{
-
-    0%{
-        transform:translate(0px,0px) rotate(0deg);
-    }
-
-    25%{
-        transform:translate(-3px,-6px) rotate(-3deg);
-    }
-
-    50%{
-        transform:translate(3px,4px) rotate(3deg);
-    }
-
-    75%{
-        transform:translate(-2px,3px) rotate(-2deg);
-    }
-
-    100%{
-        transform:translate(0px,0px) rotate(0deg);
-    }
-    }
-/* LYRICS EFFECT */
-
-.lyrics-text{
-    font-size:28px;
-    line-height:48px;
-    opacity:0;
-    transform:translateY(40px);
-
-    animation:fadeLyrics 1s forwards;
-    animation-play-state:paused;
-}
-
-/* WARNA KATA SPESIAL */
-
-.lyrics-text span{
-    color:#ff5c7a;
-    font-weight:bold;
-    text-shadow:0 0 10px rgba(255,92,122,.5);
-}
-
-/* MUNCUL SATU SATU */
-
-.line1{
-    animation-delay:.5s;
-}
-
-.line2{
-    animation-delay:2s;
-}
-
-.line3{
-    animation-delay:3.5s;
-}
-
-.line4{
-    animation-delay:5s;
-}
-
-.line5{
-    animation-delay:6.5s;
-}
-
-.line6{
-    animation-delay:8s;
-}
-
-/* LOVE TEXT */
-
-.love-text{
-    opacity:0;
-    animation:fadeLyrics 1s forwards;
-    animation-delay:9.5s;
-    animation-play-state:paused;
-
-    font-size:30px;
-    color:#ffd6df;
-}
-
-/* ANIMATION */
-
-@keyframes fadeLyrics{
-
-    from{
-        opacity:0;
-        transform:translateY(30px);
-        filter:blur(10px);
-    }
-
-    to{
-        opacity:1;
-        transform:translateY(0px);
-        filter:blur(0px);
-    }
-/* =========================
 /* =========================
    EMOJI FLOAT
 ========================= */
-
-.page3{
-    position:relative;
-}
 
 .emoji{
     position:absolute;
@@ -1093,12 +896,15 @@ html,body{
     }
 
 }
+
 </style>
 </head>
 
 <body>
 
-<!-- NAV -->
+<!-- =========================
+     NAV
+========================= -->
 
 <div class="nav">
     <a href="#p1">Page 1</a>
@@ -1108,294 +914,446 @@ html,body{
     <a href="#p5">Page 5</a>
 </div>
 
-<!-- PAGE 1 -->
+
+<!-- =========================
+     PAGE 1
+========================= -->
 
 <section class="page1" id="p1">
 
-<div class="page1-content">
+    <div class="page1-content">
 
-<h1 class="crazy-text">
-<span>H</span>
-<span>a</span>
-<span>p</span>
-<span>p</span>
-<span>y</span>
+        <h1 class="crazy-text">
 
-<span>B</span>
-<span>i</span>
-<span>r</span>
-<span>t</span>
-<span>h</span>
-<span>d</span>
-<span>a</span>
-<span>y</span>
+            <span>H</span>
+            <span>a</span>
+            <span>p</span>
+            <span>p</span>
+            <span>y</span>
 
-<br><span>M</span>
-<span>y</span>
+            <span>B</span>
+            <span>i</span>
+            <span>r</span>
+            <span>t</span>
+            <span>h</span>
+            <span>d</span>
+            <span>a</span>
+            <span>y</span>
 
-<span>L</span>
-<span>o</span>
-<span>v</span>
-<span>e</span></br>
-</h1>
+            <br>
 
-<div class="baby-box">
+            <span>M</span>
+            <span>y</span>
 
-<img src="oyon.png">
+            <span>L</span>
+            <span>o</span>
+            <span>v</span>
+            <span>e</span>
 
-<br>
+        </h1>
 
-<button class="open-btn" onclick="openPage2()">
-open me
-</button>
 
-</div>
+        <div class="baby-box">
 
-</div>
+            <img src="oyon.png">
+
+            <br>
+
+            <button class="open-btn" onclick="openPage2()">
+                open me
+            </button>
+
+        </div>
+
+    </div>
 
 </section>
 
-<!-- PAGE 2 -->
+
+<!-- =========================
+     PAGE 2
+========================= -->
 
 <section class="page2" id="p2">
 
-<div class="text-love">
-Every photo reminds me how precious you are.
-The laughter, the conversations, and every little moment with you
-will always stay inside my heart forever.
-</div>
+    <div class="text-love">
 
-<div class="polaroid-wrapper">
+        Every photo reminds me how precious you are.
+        The laughter, the conversations, and every little moment with you
+        will always stay inside my heart forever.
 
-<div class="polaroid p1">
-<img src="lima.jpg">
-</div>
+    </div>
 
-<div class="polaroid p2">
-<img src="dua.jpg">
-</div>
 
-<div class="polaroid p3">
-<img src="empat.jpg">
-</div>
+    <div class="polaroid-wrapper">
 
-<div class="polaroid p4">
-<img src="satu.jpg">
-</div>
+        <div class="polaroid p1">
+            <img src="lima.jpg">
+        </div>
 
-<div class="polaroid p5">
-<img src="tiga.jpg">
-</div>
+        <div class="polaroid p2">
+            <img src="dua.jpg">
+        </div>
 
-</div>
+        <div class="polaroid p3">
+            <img src="empat.jpg">
+        </div>
+
+        <div class="polaroid p4">
+            <img src="satu.jpg">
+        </div>
+
+        <div class="polaroid p5">
+            <img src="tiga.jpg">
+        </div>
+
+    </div>
 
 </section>
 
-<!-- PAGE 3 -->
+
+<!-- =========================
+     PAGE 3
+========================= -->
+
 <section class="page3" id="p3">
 
-<div class="words w1">thoughtful</div>
-<div class="words w2">Warmhearted</div>
-<div class="words w3">Funny</div>
-<div class="words w4">Supportive</div>
+    <div class="words w1">thoughtful</div>
+    <div class="words w2">Warmhearted</div>
+    <div class="words w3">Funny</div>
+    <div class="words w4">Supportive</div>
 
-<img class="main-face" src="yon.png">
+    <img class="main-face" src="yon.png">
 
-<div class="words w5">Loyal</div>
-<div class="words w6">Calm</div>
-<div class="words w7">Caring</div>
-<div class="words w8">Unforgettable</div>
+    <div class="words w5">Loyal</div>
+    <div class="words w6">Calm</div>
+    <div class="words w7">Caring</div>
+    <div class="words w8">Unforgettable</div>
 
 </section>
 
-<!-- PAGE 4 -->
+
+<!-- =========================
+     PAGE 4
+========================= -->
 
 <section class="page4" id="p4">
 
-<div class="letter-box">
-<h1 class="wave-text moving-text glow-text title-love">
-Happy Birthday, My Love
-</h1>
-<p class="lyrics-text line1">
-I hope today gives you the same <span>happiness</span> you give to everyone around you.
-</p>
+    <div class="letter-box">
 
-<p class="lyrics-text line2">
-Thank you for always being someone who makes life feel <span>calmer</span>,
-warmer, and more meaningful.
-</p>
+        <h1 class="wave-text moving-text glow-text title-love">
+            Happy Birthday, My Love
+        </h1>
 
-<p class="lyrics-text line3">
-No matter how ordinary a day is,
-you somehow make it <span>unforgettable</span>.
-</p>
 
-<p class="lyrics-text line4">
-I hope this year brings you <span>good health</span>,
-new memories, and moments that truly make you smile.
-</p>
+        <p class="lyrics-text line1">
+            I hope today gives you the same
+            <span>happiness</span>
+            you give to everyone around you.
+        </p>
 
-<p class="lyrics-text line5">
-And even though this website is simple,
-every part of it was made while thinking about <span>you</span>.
-</p>
 
-<p class="lyrics-text line6">
-<span>Happy Birthday</span> once again.
-I hope your day feels special from beginning to end.
-</p>
+        <p class="lyrics-text line2">
+            Thank you for always being someone who makes life feel
+            <span>calmer</span>,
+            warmer, and more meaningful.
+        </p>
 
-<br><br>
 
-<p class="love-text">
-Love, Dinara.
-</p>
-</div>
+        <p class="lyrics-text line3">
+            No matter how ordinary a day is,
+            you somehow make it
+            <span>unforgettable</span>.
+        </p>
+
+
+        <p class="lyrics-text line4">
+            I hope this year brings you
+            <span>good health</span>,
+            new memories, and moments that truly make you smile.
+        </p>
+
+
+        <p class="lyrics-text line5">
+            And even though this website is simple,
+            every part of it was made while thinking about
+            <span>you</span>.
+        </p>
+
+
+        <p class="lyrics-text line6">
+            <span>Happy Birthday</span>
+            once again.
+            I hope your day feels special from beginning to end.
+        </p>
+
+
+        <br><br>
+
+
+        <p class="love-text">
+            Love, Dinara.
+        </p>
+
+    </div>
 
 </section>
 
-<!-- PAGE 5 -->
+
+<!-- =========================
+     PAGE 5
+========================= -->
 
 <section class="page5" id="p5">
 
-<div class="song-box">
+    <div class="left-photo">
 
-<h1>Songs-that describes you</h1>
+        <img src="seonghyeon.jpg">
 
-<div class="song-grid">
-<section class="page5" id="p5">
+    </div>
 
-<div class="left-photo">
-  <img src="seonghyeon.jpg">
-</div>
 
-<div class="song-box">
+    <div class="song-box">
 
-<h1>Songs</h1>
+        <h1>Songs-that describes you</h1>
 
-<div class="song-grid">
 
-  <div class="song" onclick="playSong('eyes')">
-    <img src="eyesyou.jpg">
-    <p>Eyes off you</p>
-  </div>
+        <div class="song-grid">
 
-  <div class="song" onclick="playSong('attention')">
-    <img src="atten.jpg">
-    <p>Attention</p>
-  </div>
+            <div class="song" onclick="playSong('eyes')">
 
-  <div class="song" onclick="playSong('when')">
-    <img src="wheniwas.jpg">
-    <p>When i was your man</p>
-  </div>
+                <img src="eyesyou.jpg">
 
-  <div class="song" onclick="playSong('risk')">
-    <img src="riskitall.jpg">
-    <p>Risk it all</p>
-  </div>
+                <p>
+                    Eyes off you
+                </p>
 
-</div>
+            </div>
+
+
+            <div class="song" onclick="playSong('attention')">
+
+                <img src="atten.jpg">
+
+                <p>
+                    Attention
+                </p>
+
+            </div>
+
+
+            <div class="song" onclick="playSong('when')">
+
+                <img src="wheniwas.jpg">
+
+                <p>
+                    When i was your man
+                </p>
+
+            </div>
+
+
+            <div class="song" onclick="playSong('risk')">
+
+                <img src="riskitall.jpg">
+
+                <p>
+                    Risk it all
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <button class="music-btn" onclick="playMusic()">
+            Play Music
+        </button>
+
+    </div>
+
 </section>
-<button class="music-btn" onclick="playMusic()">
-Play Music
-</button>
 
-</div>
 
-</section>
-
-<!-- MUSIC -->
+<!-- =========================
+     MUSIC
+========================= -->
 
 <audio id="music" loop></audio>
+
+
 <script>
-let music = document.getElementById("music");
+
+/* =========================
+   MUSIC
+========================= */
+
+const music = document.getElementById("music");
+
 
 const songs = {
+
     eyes: "eyesoffyou.mp3",
+
     attention: "attention.mp3",
+
     when: "wheniwasyourman.mp3",
+
     risk: "riskitall.mp3"
+
 };
 
+
 let currentSong = "";
+
 
 function playSong(key){
 
     const selectedSong = songs[key];
 
+
     if(currentSong !== selectedSong){
+
+        music.pause();
+
         music.src = selectedSong;
+
         currentSong = selectedSong;
-        music.play();
-    } else {
-        if(music.paused){
-            music.play();
-        } else {
-            music.pause();
-        }
+
+        music.load();
+
+        music.play().catch(error => {
+
+            console.log(
+                "Browser menunggu interaksi pengguna."
+            );
+
+        });
+
     }
-}
-</script>
 
-<script>
+    else{
 
-function openPage2(){
-    document.getElementById("p2").scrollIntoView({
-        behavior:'smooth'
-    });
+        if(music.paused){
+
+            music.play().catch(error => {
+
+                console.log(
+                    "Browser menunggu interaksi pengguna."
+                );
+
+            });
+
+        }
+
+        else{
+
+            music.pause();
+
+        }
+
+    }
+
 }
+
 
 function playMusic(){
 
-    let music = document.getElementById("music");
+    if(!currentSong){
+
+        currentSong = songs.eyes;
+
+        music.src = currentSong;
+
+        music.load();
+
+    }
+
 
     if(music.paused){
-        music.play();
-        alert("Music Playing ♡");
-    }else{
+
+        music.play().catch(error => {
+
+            console.log(
+                "Music membutuhkan interaksi pengguna."
+            );
+
+        });
+
+    }
+
+    else{
+
         music.pause();
-        alert("Music Paused");
+
     }
 
 }
 
-/* POLAROID ANIMATION */
 
-const wrapper = document.querySelector(".polaroid-wrapper");
+/* =========================
+   OPEN PAGE 2
+========================= */
+
+function openPage2(){
+
+    document.getElementById("p2").scrollIntoView({
+
+        behavior:'smooth'
+
+    });
+
+}
+
+
+/* =========================
+   POLAROID ANIMATION
+========================= */
+
+const wrapper =
+    document.querySelector(".polaroid-wrapper");
+
 
 window.addEventListener("scroll", ()=>{
 
-    const trigger = wrapper.getBoundingClientRect().top;
+    if(!wrapper) return;
+
+
+    const trigger =
+        wrapper.getBoundingClientRect().top;
+
 
     if(trigger < window.innerHeight - 100){
+
         wrapper.classList.add("active");
+
     }
 
 });
 
-/* AUTO PLAY MUSIC */
 
-window.addEventListener("click", ()=>{
+/* =========================
+   LYRICS SHOW ON SCROLL
+========================= */
 
-    const music = document.getElementById("music");
+const lyrics =
+    document.querySelectorAll(
+        ".lyrics-text, .love-text"
+    );
 
-    music.play();
-
-},{ once:true });
-/* LYRICS SHOW ON SCROLL */
-
-const lyrics = document.querySelectorAll(".lyrics-text, .love-text");
 
 function showLyrics(){
 
     lyrics.forEach((item)=>{
 
-        const top = item.getBoundingClientRect().top;
+        const top =
+            item.getBoundingClientRect().top;
+
 
         if(top < window.innerHeight - 50){
 
-            item.style.animationPlayState = "running";
+            item.style.animationPlayState =
+                "running";
 
         }
 
@@ -1403,9 +1361,49 @@ function showLyrics(){
 
 }
 
-window.addEventListener("scroll", showLyrics);
+
+window.addEventListener(
+    "scroll",
+    showLyrics
+);
+
 
 showLyrics();
+
+
+/* =========================
+   AUTO PLAY MUSIC
+========================= */
+
+window.addEventListener("click", ()=>{
+
+    /*
+       Browser biasanya tidak mengizinkan
+       autoplay sebelum user melakukan interaksi.
+       Setelah user klik halaman, musik bisa dijalankan.
+    */
+
+    if(!currentSong){
+
+        currentSong = songs.eyes;
+
+        music.src = currentSong;
+
+        music.load();
+
+    }
+
+
+    music.play().catch(error => {
+
+        console.log(
+            "Autoplay membutuhkan interaksi pengguna."
+        );
+
+    });
+
+},{ once:true });
+
 </script>
 
 </body>
